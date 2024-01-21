@@ -1,10 +1,10 @@
 def tukar_data(arr, i, j): """ Fungsi ini bertugas menukar nilai antara dua elemen di dalam array arr pada posisi i dan j.
 
-Parameters:
-    - arr: Array yang berisi elemen-elemen yang akan ditukar.
-    - i, j: Indeks elemen yang akan ditukar.
-"""
-arr[i], arr[j] = arr[j], arr[i]
+`Parameters:`
+    `- arr: Array yang berisi elemen-elemen yang akan ditukar.`
+    `- i, j: Indeks elemen yang akan ditukar.`
+`"""`
+`arr[i], arr[j] = arr[j], arr[i]`
 def bubble_sort(arr): """ Fungsi ini mengimplementasikan algoritme pengurutan gelembung untuk mengurutkan array arr secara ascending.
 
 Parameters:
@@ -38,7 +38,6 @@ with open("hasil_pengurutan.txt", "w") as file:
 def tampilkan_menu(): """ Fungsi ini menampilkan menu pilihan untuk pengguna. """ print("\nTampilan menu") print("1. Input angka") print("2. Tampil hasil pengurutan") print("3. Selesai")
 
 if name == "main": angka = []
-
 
 while True:
     tampilkan_menu()
