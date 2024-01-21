@@ -39,6 +39,7 @@ def tampilkan_menu(): """ Fungsi ini menampilkan menu pilihan untuk pengguna. ""
 
 if name == "main": angka = []
 
+
 while True:
     tampilkan_menu()
     pilihan = input("Masukkan pilihan [1/2/3] : ")
